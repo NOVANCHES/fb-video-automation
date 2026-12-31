@@ -1,5 +1,4 @@
 [
-  "gaming_halo_warthog_physics",
   "gaming_pac_man_kill_screen",
   "gaming_skyrim_arrow_knee",
   "gaming_tetris_soviet_origins",
@@ -48,5 +47,6 @@
   "gaming_sonic_blast_processing",
   "gaming_diablo_skeleton_king",
   "gaming_halo_warthog_physics",
-  "gaming_pac_man_kill_screen"
+  "gaming_pac_man_kill_screen",
+  "gaming_skyrim_arrow_knee"
 ]
